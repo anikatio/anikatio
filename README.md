@@ -1,12 +1,4 @@
 <div>
-  <a href="https://github.com/anikatio">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=anikatio&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anikatio&layout=compact&langs_count=7&theme=tokyonight"/>
-  </a>
-</div>
-
-<div>
-  <br>
   <img align="center" alt="JavaScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
   <img align="center" alt="TypeScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
   <img align="center" alt="React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
@@ -29,4 +21,7 @@
 
 <br>
 
-<img alt="Snake animation" src="https://raw.githubusercontent.com/anikatio/anikatio/output/github-contribution-grid-snake.svg">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anikatio/anikatio/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Snake animation" src="https://raw.githubusercontent.com/anikatio/anikatio/output/github-contribution-grid-snake.svg">
+</picture>
